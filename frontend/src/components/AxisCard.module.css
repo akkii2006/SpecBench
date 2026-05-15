@@ -1,0 +1,89 @@
+.card {
+  border: 1px solid var(--border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s;
+}
+
+.weakest {
+  border-color: #332200;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.name {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+
+.weakTag {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aa7700;
+  border: 1px solid #332200;
+  padding: 2px 6px;
+}
+
+.score {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.bar {
+  height: 1px;
+  background: var(--border);
+  width: 100%;
+}
+
+.fill {
+  height: 100%;
+  background: var(--text);
+  transition: width 0.6s ease;
+}
+
+.reasoning {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.rec {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.recLabel {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.recText {
+  font-size: 12px;
+  color: var(--text);
+  line-height: 1.5;
+}

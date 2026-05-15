@@ -1,0 +1,108 @@
+.row {
+  border-bottom: 1px solid var(--border);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 32px 100px 1fr auto;
+  align-items: start;
+  gap: 16px;
+  padding: 16px;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+  padding-top: 2px;
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+.adversarial {
+  border-color: #332200;
+  color: #aa7700;
+}
+
+.edge_case {
+  border-color: #001133;
+  color: #3366aa;
+}
+
+.prompt {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.toggle, .delete {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: color 0.12s, border-color 0.12s;
+  white-space: nowrap;
+}
+
+.toggle:hover {
+  color: var(--text);
+  border-color: var(--border-hover);
+}
+
+.delete:hover {
+  color: #ff4444;
+  border-color: #331111;
+}
+
+.code {
+  padding: 0 16px 16px 16px;
+}
+
+.regen {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: color 0.12s, border-color 0.12s;
+  white-space: nowrap;
+}
+
+.regen:hover:not(:disabled) {
+  color: var(--text);
+  border-color: var(--border-hover);
+}
+
+.regen:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
