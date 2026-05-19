@@ -79,18 +79,6 @@ VITE_BACKEND_URL=http://localhost:4000
 Starts on `http://localhost:3000`.
 
 ---
-
-## Built by
-
-Venkat Akhil Lakkapragada
-
-Activate AI Fellows Program Application, Summer 2026
-
-GitHub: https://github.com/akkii2006
-
-Email: lvakhil06@gmail.com
-
----
 ## Screenshots
 
 ![Spec screen](img2.png)
